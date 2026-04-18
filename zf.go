@@ -8,10 +8,11 @@ package dm
 import (
 	"context"
 	"database/sql/driver"
-	"dm/util"
 	"io"
 	"reflect"
 	"time"
+
+	"github.com/GihcctpD/dm/util"
 )
 
 const SQL_GET_DSC_EP_SITE = "SELECT " +

@@ -8,12 +8,13 @@ package dm
 import (
 	"context"
 	"database/sql/driver"
-	"dm/util"
 	"fmt"
 	"io"
 	"reflect"
 	"strconv"
 	"time"
+
+	"github.com/GihcctpD/dm/util"
 )
 
 type logFilter struct{}
